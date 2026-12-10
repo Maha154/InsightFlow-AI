@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Local data and generated files
+data/
+uploads/
+reports/
+*.sqlite3
+*.db
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
